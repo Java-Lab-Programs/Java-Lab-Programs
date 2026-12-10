@@ -1,11 +1,9 @@
 # Veltrix
 
-A collection of complete, beginner-friendly Java programs from the **Object Oriented Programming with Java (1BIS302)** Laboratory Manual (Department of Information Science & Engineering, Dayananda Sagar College of Engineering, Academic Year 2026–27).
 
 ## Java Version Requirements
 
-- **Java Development Kit (JDK):** Java 8 (JDK 1.8) or higher (recommended: JDK 17 LTS or JDK 21 LTS).
-- Any standard IDE (VS Code, IntelliJ IDEA, Eclipse, NetBeans) or command-line terminal with `javac` and `java` configured.
+
 
 ## Experiments & Programs
 
