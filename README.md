@@ -1,4 +1,4 @@
-# Java-Lab-Programs
+# Veltrix
 
 A collection of complete, beginner-friendly Java programs from the **Object Oriented Programming with Java (1BIS302)** Laboratory Manual (Department of Information Science & Engineering, Dayananda Sagar College of Engineering, Academic Year 2026–27).
 
