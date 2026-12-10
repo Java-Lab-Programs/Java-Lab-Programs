@@ -21,6 +21,10 @@ A collection of complete, beginner-friendly Java programs from the **Object Orie
 | **Experiment 08** | Searching Operations on Arrays (Linear & Binary Search) | [`StudentArraySearching.java`](Experiment-08/StudentArraySearching.java) |
 | **Experiment 09** | Sorting an Array of Product Prices (Bubble & Selection Sort) | [`ProductPriceSorting.java`](Experiment-09/ProductPriceSorting.java) |
 | **Experiment 10** | Matrix Multiplication Operations | [`MatrixMultiplication.java`](Experiment-10/MatrixMultiplication.java) |
+| **Experiment 11** | ComplexNumber Class (Constructors, `this`, Overloaded `add()` and `multiply()`) | [`ComplexNumber.java`](Experiment-11/ComplexNumber.java) |
+| **Experiment 12** | Hospital Patients & Beds (Static Members, Recursion, Garbage Collection) | [`Hospital.java`](Experiment-12/Hospital.java) |
+| **Experiment 13** | Digital Wallet with Custom `InsufficientFundsException` | [`InsufficientFundsException.java`](Experiment-13/InsufficientFundsException.java), [`DigitalWallet.java`](Experiment-13/DigitalWallet.java) |
+| **Experiment 14** | Student Records using `ArrayList` and `Iterator` | [`StudentManager.java`](Experiment-14/StudentManager.java) |
 
 ### Detailed Program Breakdown
 
@@ -44,6 +48,14 @@ A collection of complete, beginner-friendly Java programs from the **Object Orie
    - `ProductPriceSorting.java` — Sorts an array of products in ascending order of price using Bubble Sort or Selection Sort via `switch-case`.
 10. **Experiment-10**
     - `MatrixMultiplication.java` — Multiplies a student marks matrix by a subject weightages matrix to compute weighted scores.
+11. **Experiment-11**
+    - `ComplexNumber.java` — Demonstrates default, parameterized, and copy constructors, `this` keyword, overloaded `add()` and `multiply()` methods, and object reference comparison.
+12. **Experiment-12**
+    - `Hospital.java` — Demonstrates static members (`totalPatients`, `availableBeds`), recursive billing calculation, and garbage collection (`finalize()`).
+13. **Experiment-13**
+    - `InsufficientFundsException.java` & `DigitalWallet.java` — Implements a custom checked exception and handles deposits/withdrawals with `try`/`catch`/`finally`.
+14. **Experiment-14**
+    - `StudentManager.java` — Manages student records (`insert`, `search`, `updateCgpa`, `remove`, `displayAll`) using `ArrayList` and `Iterator`.
 
 ## How to Compile and Run
 
